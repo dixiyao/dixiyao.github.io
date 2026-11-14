@@ -1773,6 +1773,12 @@ a:hover {
     }
 }
 
+.blog-modal .katex-display {
+    overflow-x: auto;
+    overflow-y: hidden;
+    padding: 0.5rem 0;
+}
+
 /* Blog figures: constrained thumbnails, click to enlarge via image modal */
 .markdown-content img {
     max-width: 100%;

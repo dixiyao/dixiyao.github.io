@@ -1,6 +1,14 @@
 {
   "posts": [
     {
+      "id": "past_and_future",
+      "title": "The Future Is the Past: A Random Thought Experiment",
+      "author": "Dixi Yao",
+      "date": "2026-11-14",
+      "content": "blog_posts/past_and_future.md",
+      "math": true
+    },
+    {
       "id": "csphdapp",
       "title": "Prepare Your Application for CS PhD.",
       "author": "Dixi Yao",

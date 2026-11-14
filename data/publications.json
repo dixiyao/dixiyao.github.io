@@ -249,12 +249,12 @@
               "image": "paper_figs/rkvlsh.png"
             },
             {
-              "authors": "Minghui Liu, Tahseen Rabbani, Aadi Palnitkar, Hyunwoo Jae, Kyle Rui Sang, **Dixi Yao**, Shayan Shabihi, Fuheng Zhao, Tian Li, Ce Zhang, Furong Huang, Kunpeng Zhang",
+              "authors": "Minghui Liu, Aadi Palnitkar, Tahseen Rabbani,Kyle Rui Sang, **Dixi Yao**, Shayan Shabihi, Hyunwoo Jae, Kaiwen Chen, Fuheng Zhao, Kunpeng Zhang, Tian Li, Ce Zhang, Furong Huang",
               "title": "Hold Onto That Thought: Assessing KV Cache Compression On Reasoning",
-              "venue": "NeurIPS 2025 Workshop",
-              "venueType": "workshop",
+              "venue": "EACL 2027 (Findings)",
+              "venueType": "conference",
               "links": {
-                "paper": "https://openreview.net/forum?id=OtZtLYAdQY",
+                "paper": "https://openreview.net/forum?id=EHmgzThkEd",
                 "arxiv": "https://arxiv.org/abs/2512.12008"
               },
               "image": "paper_figs/kvcache_compression.png"

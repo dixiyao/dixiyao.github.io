@@ -16,6 +16,38 @@
         gfm: true
     });
 
+    // Parse math before Markdown can interpret TeX backslashes or underscores.
+    // Use this parser only for posts that opt in, leaving currency in other posts alone.
+    const mathMarkdown = new marked.Marked({ breaks: true, gfm: true });
+    mathMarkdown.use({
+        extensions: [
+            {
+                name: 'displayMath',
+                level: 'block',
+                start(src) { return src.indexOf('$$'); },
+                tokenizer(src) {
+                    const match = /^\$\$[ \t]*\n([\s\S]+?)\n\$\$[ \t]*(?:\n|$)/.exec(src);
+                    if (match) return { type: 'displayMath', raw: match[0], text: match[1] };
+                },
+                renderer(token) {
+                    return katex.renderToString(token.text, { displayMode: true, throwOnError: false, trust: false });
+                }
+            },
+            {
+                name: 'inlineMath',
+                level: 'inline',
+                start(src) { return src.indexOf('$'); },
+                tokenizer(src) {
+                    const match = /^\$(?!\$)((?:\\[^\n]|[^$\\\n])+)\$(?!\$)/.exec(src);
+                    if (match) return { type: 'inlineMath', raw: match[0], text: match[1] };
+                },
+                renderer(token) {
+                    return katex.renderToString(token.text, { displayMode: false, throwOnError: false, trust: false });
+                }
+            }
+        ]
+    });
+
     const blogContentCache = new Map();
     const isLocalDevelopment = ['localhost', '127.0.0.1'].includes(window.location.hostname);
 
@@ -1218,7 +1250,7 @@
                 <button onclick="this.closest('.blog-modal').remove()" style="position: absolute; top: 1rem; right: 1rem; background: none; border: none; font-size: 2rem; cursor: pointer; color: #666;">&times;</button>
                 <h1>${post.title}</h1>
                 <div class="blog-date">${new Date(post.date).toLocaleDateString('en-US', { year: 'numeric', month: 'long', day: 'numeric' })}</div>
-                <div class="markdown-content" style="margin-top: 2rem;">${DOMPurify.sanitize(marked.parse(content))}</div>
+                <div class="markdown-content" style="margin-top: 2rem;">${DOMPurify.sanitize((post.math && typeof katex !== 'undefined' ? mathMarkdown : marked).parse(content))}</div>
             </div>
         `;
         
