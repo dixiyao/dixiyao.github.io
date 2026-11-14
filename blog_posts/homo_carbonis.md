@@ -358,3 +358,7 @@ This essay is a synthetic report of ideas, not an empirical proof that "AI must 
 ---
 
 *📄 Original illustrated PDF (Chinese): [Homo Carbonis — 碳基智人的未来考古学](https://github.com/dixiyao/dixiyao.github.io/blob/master/assests/papers/homo-carbonis.pdf). Translation into English is my own; the four diagrams above were redrawn in English from the originals.*
+
+## Collaboration
+
+If you are interested in this topic and want to collaborate or conduct research projects based on the current materials, please let me know. You can reach out to me via email.

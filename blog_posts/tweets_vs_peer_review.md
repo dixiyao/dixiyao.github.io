@@ -93,3 +93,7 @@ The gatekeepers have changed. Gatekeeping itself is not optional — attention i
 **Paper:** [Do Tweets Beat Peer Review? (PDF)](assests/papers/do-tweets-beat-peer-review.pdf)
 
 *This paper was produced with ARIS (Automated Research Investigation System), my agent-based research workflow — see my earlier post ["My Research Workflow with Agents"](#post:research_assistant). All quantitative claims were verified by me against the original sources; a full LLM-usage disclosure is in the paper's appendix.*
+
+## Collaboration
+
+If you are interested in this topic and want to collaborate or conduct research projects based on the current materials, please let me know. You can reach out to me via email.

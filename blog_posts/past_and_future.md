@@ -1,7 +1,7 @@
 +++
 author = "Dixi Yao"
 title = "The Future Is the Past: A Random Thought Experiment"
-date = "2026-11-14"
+date = "2026-11-13"
 +++
 
 I finally have time to write something now that I have submitted the first version of my ICLR 2027 rebuttal. It has been pretty exhausting, and I haven't received any responses yet. During the rebuttal, though, I have had a feeling that today's conferences and AI community are very random. Two years ago, in my blog post [Prepare Your Application for CS PhD.](#post:csphdapp), I already said that a good paper may not get accepted, and an accepted paper is not necessarily a good paper. Today, this feels even more true. Whether a paper gets accepted seems to have become a lottery.
@@ -76,3 +76,7 @@ where $B_0'$ is a reconstructed brain and $C_0$ is the hypothetical consciousnes
 1. Such a transfer of consciousness may require tremendous energy, more than the current universe can supply. The energy available at any time $t$ may not be enough to support travel to $T$.
 2. We assume that the quantum state of consciousness and its transfer is independent of the closed universe, but we do not know whether this assumption holds. It cannot be independent of the universe.
 3. The discussion of consciousness in the "What If?" section is not scientifically valid.
+
+## Collaboration
+
+If you are interested in this topic and want to collaborate or conduct research projects based on the current materials, please let me know. You can reach out to me via email.

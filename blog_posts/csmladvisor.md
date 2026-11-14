@@ -57,3 +57,7 @@ Reviews are subjective, self-selected reports — never ground truth about a per
 **Tool:** [dixiyao.github.io/csmladvisor](https://dixiyao.github.io/csmladvisor/) · **Paper:** [PDF](assests/papers/portraits-of-graduate-advising.pdf) · **Code:** [CS-ML-Advisor-Helper](https://github.com/dixiyao/CS-ML-Advisor-Helper)
 
 *Like the tweets paper, this study was produced with my agent-based research workflow — see ["My Research Workflow with Agents"](#post:research_assistant). All numbers were verified against the analysis pipeline in the repo; ethics protocol and limitations are in the paper's appendix.*
+
+## Collaboration
+
+If you are interested in this topic and want to collaborate or conduct research projects based on the current materials, please let me know. You can reach out to me via email.
