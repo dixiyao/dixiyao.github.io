@@ -1,6 +1,13 @@
 {
   "posts": [
     {
+      "id": "gtaorcrimson",
+      "title": "A Metaphor for Good Research: GTA or Crimson Desert?",
+      "author": "Dixi Yao",
+      "date": "2026-11-16",
+      "content": "blog_posts/gtaorcrimson.md"
+    },
+    {
       "id": "aigod",
       "title": "Will AI Create the Concept of God?",
       "author": "Dixi Yao",

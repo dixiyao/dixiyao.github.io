@@ -1791,6 +1791,20 @@ a:hover {
     text-align: center;
 }
 
+.blog-figure-pair {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    align-items: center;
+    gap: 1rem;
+    margin: 1.5rem auto;
+}
+
+.blog-figure-pair .blog-figure {
+    margin: 0;
+    min-width: 0;
+    max-width: none;
+}
+
 .blog-figure-image {
     display: block;
     width: 100%;
